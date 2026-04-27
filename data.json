@@ -1,0 +1,29 @@
+{
+  "2026-04-26": {
+    "water": 32.0,
+    "workouts": [
+      {
+        "type": "pilates",
+        "minutes": 50
+      },
+      {
+        "type": "walking",
+        "minutes": 30,
+        "distance": 1.8
+      }
+    ]
+  },
+  "2026-04-27": {
+    "water": 80.0,
+    "workouts": [
+      {
+        "type": "pilates",
+        "minutes": 45
+      },
+      {
+        "type": "tennis",
+        "minutes": 50
+      }
+    ]
+  }
+}
